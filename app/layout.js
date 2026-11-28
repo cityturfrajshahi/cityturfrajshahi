@@ -8,8 +8,8 @@ import PaymentStatusHandler from '@/components/PaymentStatusHandler';
 import { Suspense } from 'react';
 
 export const metadata = {
-  title: "Game On Mymensingh",
-  description: "Premier Football Experience in Mymensingh!",
+  title: "City Turf Rajshahi",
+  description: "Premier Football Experience in Rajshahi!",
 };
 
 export default function RootLayout({ children }) {

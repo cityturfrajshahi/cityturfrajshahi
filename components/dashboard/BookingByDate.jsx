@@ -13,7 +13,7 @@ export default function BookingByDate() {
   };
 
   const [selectedDate, setSelectedDate] = useState(getTodayDate());
-  const [selectedArena, setSelectedArena] = useState("Game On Mymensingh");
+  const [selectedArena, setSelectedArena] = useState("City Turf Rajshahi");
   const [loading, setLoading] = useState(true);
 
   // System's actual time slots from ManageSlotPrice.jsx
@@ -200,8 +200,8 @@ export default function BookingByDate() {
             value={selectedArena}
             onChange={(e) => setSelectedArena(e.target.value)}
           >
-            <option value="Game On Mymensingh">Game On Mymensingh</option>
-            <option value="Game On Mymensingh">Game On Mymensingh</option>
+            <option value="City Turf Rajshahi">City Turf Rajshahi</option>
+            <option value="City Turf Rajshahi">City Turf Rajshahi</option>
             <option value="Time Up">Time Up</option>
           </select>
         </div>
@@ -210,7 +210,7 @@ export default function BookingByDate() {
             className="secondary-button"
             onClick={() => {
               setSelectedDate(getTodayDate());
-              setSelectedArena("Game On Mymensingh");
+              setSelectedArena("City Turf Rajshahi");
             }}
             style={{ marginRight: '10px', backgroundColor: '#6c757d', color: '#fff', border: 'none', padding: '8px 15px', borderRadius: '4px', cursor: 'pointer' }}
           >

@@ -36,7 +36,7 @@ import {
   TIME_SLOTS
 } from "@/lib/pricing";
 
-const ARENA_NAME = "Game On Mymensingh";
+const ARENA_NAME = "City Turf Rajshahi";
 
 export default function SlotBookingView() {
   const router = useRouter();
@@ -603,7 +603,7 @@ export default function SlotBookingView() {
             <div className="qr-icon-wrap">
               <Image
                 src={qrCodeImg}
-                alt="Game On Mymensingh Booking QR"
+                alt="City Turf Rajshahi Booking QR"
                 width={52}
                 height={52}
                 style={{ width: "100%", height: "100%", objectFit: "contain" }}
@@ -632,10 +632,10 @@ export default function SlotBookingView() {
           {/* MOBILE ONLY BRAND HERO HEADER (hidden on desktop like city-turf-cafe) */}
           <div className="mobile-brand-header">
             <div className="mobile-hero-tag">
-              ময়মনসিংহ, ময়মনসিংহ • ২৪ ঘণ্টা খোলা
+              রাজশাহী, রাজশাহী • ২৪ ঘণ্টা খোলা
             </div>
             <h2 className="mobile-hero-title">
-              গেম অন <span className="mobile-brand-pill">ময়মনসিংহ</span>
+              City Turf <span className="mobile-brand-pill">Rajshahi</span>
             </h2>
             <p className="mobile-hero-sub">
               ৭-এ-সাইড ফুটসাল গ্রাউন্ড • ডার্কলাইটে সজ্জিত

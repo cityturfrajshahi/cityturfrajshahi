@@ -63,10 +63,10 @@ export default function SigninPage() {
 
           <div className="signin__form-wrap">
             <h3 className="secondary-heading signin__heading">
-              Welcome to Game On Mymensingh
+              Welcome to City Turf Rajshahi
             </h3>
             <p className="primary-text signin__text">
-              Game On Mymensingh - Premier Football Experience
+              City Turf Rajshahi - Premier Football Experience
             </p>
 
             <form className="signin__form" onSubmit={handleLogin}>

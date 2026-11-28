@@ -4,7 +4,7 @@ const incomeSchema = new mongoose.Schema({
   arena: {
     type: String,
     required: true,
-    enum: ["Companigonj Turf Zone", "Time Up"],
+    enum: ["City Turf Rajshahi", "Time Up"],
   },
   type: {
     type: String,

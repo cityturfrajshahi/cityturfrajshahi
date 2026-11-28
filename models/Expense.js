@@ -4,7 +4,7 @@ const expenseSchema = new mongoose.Schema({
   arena: {
     type: String,
     required: true,
-    enum: ["Game On Mymensingh", "Time Up"],
+    enum: ["City Turf Rajshahi", "Time Up"],
   },
   type: {
     type: String,

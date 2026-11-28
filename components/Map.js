@@ -18,8 +18,8 @@ const Map = () => {
                                 referrerPolicy="no-referrer-when-downgrade"
                                 className='map__map'
                             ></iframe>
-                            <h3 className='our-turfs__turf-name'>Game On Mymensingh</h3>
-                            <p className='our-turfs__turf-text'>Premier Football Experience in Mymensingh</p>
+                            <h3 className='our-turfs__turf-name'>City Turf Rajshahi</h3>
+                            <p className='our-turfs__turf-text'>Premier Football Experience in Rajshahi</p>
                         </div>
                     </div>
                 </div>
