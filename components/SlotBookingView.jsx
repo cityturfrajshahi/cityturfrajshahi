@@ -72,7 +72,7 @@ export default function SlotBookingView() {
     paymentType: "advance",
     bookingForName: "",
     bookingForPhone: "",
-    advanceAmount: 500,
+    advanceAmount: 1,
     couponCode: "",
     cashAmount: "",
   });
@@ -89,7 +89,7 @@ export default function SlotBookingView() {
   const canEnterCashAmount = ["SUPER_ADMIN", "GENERAL_ADMIN", "MANAGER", "VIEWER"].includes(role);
   const isStaff = role && role !== "REGULAR_CUSTOMER";
   const isGuest = !session;
-  const MIN_ADVANCE = 500;
+  const MIN_ADVANCE = 1;
 
   // Track Bangladesh current time
   useEffect(() => {
