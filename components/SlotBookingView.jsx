@@ -567,12 +567,12 @@ export default function SlotBookingView() {
         {/* LEFT COLUMN: HERO BRANDING & PRICING INFO */}
         <div className="brand-hero-panel">
           <div className="hero-top-tag">
-            ময়মনসিংহ, ময়মনসিংহ • ২৪ ঘণ্টা খোলা
+            রাজশাহী, রাজশাহী • ২৪ ঘণ্টা খোলা
           </div>
 
           <h1 className="hero-title">
-            গেম অন <br />
-            <span className="brand-and-pill">ময়মনসিংহ</span>
+            সিটি টার্ফ <br />
+            <span className="brand-and-pill">রাজশাহী</span>
           </h1>
 
           <p className="hero-subtitle">
@@ -635,7 +635,7 @@ export default function SlotBookingView() {
               রাজশাহী, রাজশাহী • ২৪ ঘণ্টা খোলা
             </div>
             <h2 className="mobile-hero-title">
-              City Turf <span className="mobile-brand-pill">Rajshahi</span>
+              সিটি টার্ফ <span className="mobile-brand-pill">রাজশাহী</span>
             </h2>
             <p className="mobile-hero-sub">
               ৭-এ-সাইড ফুটসাল গ্রাউন্ড • ডার্কলাইটে সজ্জিত
