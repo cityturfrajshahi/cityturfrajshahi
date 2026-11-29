@@ -581,15 +581,27 @@ export default function SlotBookingView() {
 
           <div className="hero-price-card">
             <div className="price-item">
-              <span>দিনের রেট (06–17)</span>
+              <span>ডে-লাইট সেশন (06:00am – 04:30pm)</span>
               <span className="price-dots"></span>
-              <span className="price-val">৳১৭০০ <span style={{ fontSize: "11px", fontWeight: "normal", opacity: 0.8 }}>(ছুটি ৳২০০০)</span></span>
+              <span className="price-val">৳২০০০ <span style={{ fontSize: "11px", fontWeight: "normal", opacity: 0.8 }}>(ছুটি ৳২৫০০)</span></span>
             </div>
 
             <div className="price-item">
-              <span>রাতের রেট (17–06)</span>
+              <span>গোল্ডেন আওয়ার (04:30pm – 06:00pm)</span>
               <span className="price-dots"></span>
-              <span className="price-val">৳২৫০০ <span style={{ fontSize: "11px", fontWeight: "normal", opacity: 0.8 }}>(ছুটি ৳৩০০০)</span></span>
+              <span className="price-val">৳৩৩০০ <span style={{ fontSize: "11px", fontWeight: "normal", opacity: 0.8 }}>(ছুটি ৳৩৫০০)</span></span>
+            </div>
+
+            <div className="price-item">
+              <span>মুনলাইট সেশন (06:00pm – 12:00am)</span>
+              <span className="price-dots"></span>
+              <span className="price-val">৳৩৫০০ <span style={{ fontSize: "11px", fontWeight: "normal", opacity: 0.8 }}>(ছুটি ৳৩৮০০)</span></span>
+            </div>
+
+            <div className="price-item">
+              <span>মিডনাইট এক্সপ্রেস (12:00am – 06:00am)</span>
+              <span className="price-dots"></span>
+              <span className="price-val">৳৩৩০০ <span style={{ fontSize: "11px", fontWeight: "normal", opacity: 0.8 }}>(ছুটি ৳৩৫০০)</span></span>
             </div>
 
             <div className="price-item">
