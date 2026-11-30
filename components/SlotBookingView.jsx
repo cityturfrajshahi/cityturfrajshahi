@@ -466,7 +466,7 @@ export default function SlotBookingView() {
       "জুলাই", "আগস্ট", "সেপ্টে", "অক্টো", "নভে", "ডিসে"
     ];
 
-    for (let i = 0; i < 10; i++) {
+    for (let i = 0; i < 31; i++) {
       const d = new Date(startDate);
       d.setDate(startDate.getDate() + i);
 
